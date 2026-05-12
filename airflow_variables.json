@@ -1,0 +1,11 @@
+{
+  "_comment": "Import via Airflow UI at Admin > Variables > Import. Fill in real values first.",
+
+  "SCRIPTS_DIR"          : "/opt/airflow/scripts",
+  "MODEL_PATH"           : "/opt/airflow/models/churn_model.pkl",
+  "RAW_FEATURES_TABLE"   : "ml_features.raw_customer_features",
+  "CLEAN_FEATURES_PATH"  : "/tmp/clean_features.csv",
+  "PREDICTIONS_PATH"     : "/tmp/predictions.csv",
+  "MIN_FEATURE_ROW_COUNT": "500",
+  "PREDICTION_SCHEMA"    : "ml_predictions"
+}

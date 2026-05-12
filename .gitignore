@@ -1,0 +1,34 @@
+# Secrets and environment
+.env
+*.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# Pipeline runtime outputs
+*.log
+/tmp/*.csv
+clean_features.csv
+predictions.csv
+
+# Model artifacts (store in object storage, not git)
+*.pkl
+*.joblib
+models/
+
+# Airflow
+airflow.db
+airflow.cfg
+webserver_config.py
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
